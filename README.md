@@ -1,4 +1,9 @@
 # Neon Harbor Kart GP
+[![make.fun](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/ARTISTA666/neon-harbor-kart-gp/rank.svg)
+![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/ARTISTA666/neon-harbor-kart-gp/reward.svg)
+
+Entered in [Make the best kart racer game](https://make.fun/bounty/best-kart-racer-game-20261222-1600) on make.fun.
 
 An original, complete kart racer that plays **fully offline** in a desktop
 browser from static files. No network requests, no dependencies, no build step.
